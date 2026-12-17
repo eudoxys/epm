@@ -16,7 +16,7 @@ See https://www.eudoxys.com/epm
 
     python3 -m venv .venv
     . .venv/bin/activate
-    pip install --upgrade git+https://github.com/eudoxys/epm
+    pip install --upgrade eudoxys
 
 `epm` requires Python 3.11 or later.
 
